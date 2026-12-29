@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#eceef2">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>졸업·성적 관리</title>
+<script>var t="light";try{t=localStorage.getItem("grad-theme")}catch(e){}var r=document.documentElement.dataset;r.theme=t==="dark"?"dark":"light";r.skin=t==="hongik"?"hongik":t==="dark"?"":"white"</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<nav id="nav" aria-label="화면">
+  <p class="brand"><img src="hongik-logo.svg" alt="홍익대학교" width="144" height="18"><i></i>졸업노트</p>
+  <button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20h-5v-5H9v5H4z"/></svg><span>홈</span></button>
+  <button data-tab="add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 4.5v7M8.5 12h7"/></svg><span>과목 담기</span></button>
+  <button data-tab="grades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM5 9.5h14M5 14.5h14M11 9.5V20"/></svg><span>성적</span></button>
+  <button data-tab="grad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5 12 5l9.5 4.5L12 14zM6.5 12v4.5c3 2.5 8 2.5 11 0V12"/></svg><span>학사</span></button>
+  <button data-tab="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4"/></svg><span>설정</span></button>
+</nav>
+<input id="import" type="file" accept="application/json" hidden>
+<script src="courses.js"></script>
+<script src="syllabi.js"></script>
+<script src="notices.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+<script src="firebase-config.js"></script>
+<script src="sync.js"></script>
+</body>
+</html>
